@@ -175,22 +175,6 @@ var windowsComputeNodeImages = {
 
 @export()
 type LinuxComputeNodeImage =
-  | 'CentOS_7.6'
-  | 'CentOS_7.7'
-  | 'CentOS_7.8'
-  | 'CentOS_7.9'
-  | 'CentOS_7.6_HPC'
-  | 'CentOS_7.7_HPC'
-  | 'CentOS_7.8_HPC'
-  | 'CentOS_7.9_HPC'
-  | 'CentOS_7.6_Gen2'
-  | 'CentOS_7.7_Gen2'
-  | 'CentOS_7.8_Gen2'
-  | 'CentOS_7.9_Gen2'
-  | 'CentOS_7.6_HPC_Gen2'
-  | 'CentOS_7.7_HPC_Gen2'
-  | 'CentOS_7.8_HPC_Gen2'
-  | 'CentOS_7.9_HPC_Gen2'
   | 'AlmaLinux_8_Gen1'
   | 'AlmaLinux_8_Gen2'
   | 'AlmaLinux_9_Gen1'
@@ -201,9 +185,6 @@ type LinuxComputeNodeImage =
   | 'Rocky_Linux_8_LVM'
   | 'Rocky_Linux_9_base'
   | 'Rocky_Linux_9_LVM'
-  | 'RHEL_7.7'
-  | 'RHEL_7.8'
-  | 'RHEL_7.9'
   | 'RHEL_8.5'
   | 'RHEL_8.6'
   | 'RHEL_8.7'
@@ -215,9 +196,6 @@ type LinuxComputeNodeImage =
   | 'RHEL_9.3'
   | 'RHEL_9.4'
   | 'RHEL_9.5'
-  | 'RHEL_7.7_Gen2'
-  | 'RHEL_7.8_Gen2'
-  | 'RHEL_7.9_Gen2'
   | 'RHEL_8.5_Gen2'
   | 'RHEL_8.6_Gen2'
   | 'RHEL_8.7_Gen2'
@@ -228,22 +206,13 @@ type LinuxComputeNodeImage =
   | 'RHEL_9.3_Gen2'
   | 'RHEL_9.4_Gen2'
   | 'RHEL_9.5_Gen2'
-  | 'SLES_12_SP5'
-  | 'SLES_12_SP5_HPC'
-  | 'SLES_12_SP5_Gen2'
-  | 'SLES_12_SP5_HPC_Gen2'
   | 'SLES_15_SP3_HPC'
-  | 'Ubuntu_16.04'
-  | 'Ubuntu_18.04'
   | 'Ubuntu_20.04'
   | 'Ubuntu_22.04'
   | 'Ubuntu_24.04'
-  | 'Ubuntu_16.04_Gen2'
-  | 'Ubuntu_18.04_Gen2'
   | 'Ubuntu_20.04_Gen2'
   | 'Ubuntu_22.04_Gen2'
   | 'Ubuntu_24.04_Gen2'
-  | 'Ubuntu_18.04_HPC_Gen2'
   | 'Ubuntu_20.04_HPC_Gen2'
   | 'Ubuntu_22.04_HPC_Gen2'
   | 'CustomImage'
@@ -309,120 +278,6 @@ var linuxComputeNodeImages = {
     publisher: 'resf'
     offer: 'rockylinux-x86_64'
     sku: '9-lvm'
-    version: 'latest'
-  }
-  'CentOS_7.6': {
-    publisher: 'OpenLogic'
-    offer: 'CentOS'
-    sku: '7.6'
-    version: 'latest'
-  }
-  'CentOS_7.7': {
-    publisher: 'OpenLogic'
-    offer: 'CentOS'
-    sku: '7.7'
-    version: 'latest'
-  }
-  'CentOS_7.8': {
-    publisher: 'OpenLogic'
-    offer: 'CentOS'
-    sku: '7_8'
-    version: 'latest'
-  }
-  'CentOS_7.9': {
-    publisher: 'OpenLogic'
-    offer: 'CentOS'
-    sku: '7_9'
-    version: 'latest'
-  }
-  'CentOS_7.6_HPC': {
-    publisher: 'OpenLogic'
-    offer: 'CentOS-HPC'
-    sku: '7.6'
-    version: 'latest'
-  }
-  'CentOS_7.7_HPC': {
-    publisher: 'OpenLogic'
-    offer: 'CentOS-HPC'
-    sku: '7.7'
-    version: 'latest'
-  }
-  'CentOS_7.8_HPC': {
-    publisher: 'OpenLogic'
-    offer: 'CentOS-HPC'
-    sku: '7_8'
-    version: 'latest'
-  }
-  'CentOS_7.9_HPC': {
-    publisher: 'OpenLogic'
-    offer: 'CentOS-HPC'
-    sku: '7_9'
-    version: 'latest'
-  }
-  'CentOS_7.6_Gen2': {
-    publisher: 'OpenLogic'
-    offer: 'CentOS'
-    sku: '7_6-gen2'
-    version: 'latest'
-  }
-  'CentOS_7.7_Gen2': {
-    publisher: 'OpenLogic'
-    offer: 'CentOS'
-    sku: '7_7-gen2'
-    version: 'latest'
-  }
-  'CentOS_7.8_Gen2': {
-    publisher: 'OpenLogic'
-    offer: 'CentOS'
-    sku: '7_8-gen2'
-    version: 'latest'
-  }
-  'CentOS_7.9_Gen2': {
-    publisher: 'OpenLogic'
-    offer: 'CentOS'
-    sku: '7_9-gen2'
-    version: 'latest'
-  }
-  'CentOS_7.6_HPC_Gen2': {
-    publisher: 'OpenLogic'
-    offer: 'CentOS-HPC'
-    sku: '7_6gen2'
-    version: 'latest'
-  }
-  'CentOS_7.7_HPC_Gen2': {
-    publisher: 'OpenLogic'
-    offer: 'CentOS-HPC'
-    sku: '7_7-gen2'
-    version: 'latest'
-  }
-  'CentOS_7.8_HPC_Gen2': {
-    publisher: 'OpenLogic'
-    offer: 'CentOS-HPC'
-    sku: '7_8-gen2'
-    version: 'latest'
-  }
-  'CentOS_7.9_HPC_Gen2': {
-    publisher: 'OpenLogic'
-    offer: 'CentOS-HPC'
-    sku: '7_9-gen2'
-    version: 'latest'
-  }
-  'RHEL_7.7': {
-    publisher: 'RedHat'
-    offer: 'RHEL'
-    sku: '7.7'
-    version: 'latest'
-  }
-  'RHEL_7.8': {
-    publisher: 'RedHat'
-    offer: 'RHEL'
-    sku: '7.8'
-    version: 'latest'
-  }
-  'RHEL_7.9': {
-    publisher: 'RedHat'
-    offer: 'RHEL'
-    sku: '7_9'
     version: 'latest'
   }
   'RHEL_8.5': {
@@ -491,24 +346,6 @@ var linuxComputeNodeImages = {
     sku: '9_5'
     version: 'latest'
   }
-  'RHEL_7.7_Gen2': {
-    publisher: 'RedHat'
-    offer: 'RHEL'
-    sku: '77-gen2'
-    version: 'latest'
-  }
-  'RHEL_7.8_Gen2': {
-    publisher: 'RedHat'
-    offer: 'RHEL'
-    sku: '78-gen2'
-    version: 'latest'
-  }
-  'RHEL_7.9_Gen2': {
-    publisher: 'RedHat'
-    offer: 'RHEL'
-    sku: '79-gen2'
-    version: 'latest'
-  }
   'RHEL_8.5_Gen2': {
     publisher: 'RedHat'
     offer: 'RHEL'
@@ -569,46 +406,10 @@ var linuxComputeNodeImages = {
     sku: '95_gen2'
     version: 'latest'
   }
-  SLES_12_SP5: {
-    publisher: 'SUSE'
-    offer: 'sles-12-sp5'
-    sku: 'gen1'
-    version: 'latest'
-  }
-  SLES_12_SP5_HPC: {
-    publisher: 'SUSE'
-    offer: 'sles-12-sp5-hpc'
-    sku: 'gen1'
-    version: 'latest'
-  }
-  SLES_12_SP5_Gen2: {
-    publisher: 'SUSE'
-    offer: 'sles-12-sp5'
-    sku: 'gen2'
-    version: 'latest'
-  }
-  SLES_12_SP5_HPC_Gen2: {
-    publisher: 'SUSE'
-    offer: 'sles-12-sp5-hpc'
-    sku: 'gen2'
-    version: 'latest'
-  }
   SLES_15_SP3_HPC: {
     publisher: 'SUSE'
     offer: 'sles-15-sp3-hpc'
     sku: 'gen1'
-    version: 'latest'
-  }
-  'Ubuntu_16.04': {
-    publisher: 'Canonical'
-    offer: 'UbuntuServer'
-    sku: '16.04-LTS'
-    version: 'latest'
-  }
-  'Ubuntu_18.04': {
-    publisher: 'Canonical'
-    offer: 'UbuntuServer'
-    sku: '18.04-LTS'
     version: 'latest'
   }
   'Ubuntu_20.04': {
@@ -629,18 +430,6 @@ var linuxComputeNodeImages = {
     sku: 'server-gen1'
     version: 'latest'
   }
-  'Ubuntu_16.04_Gen2': {
-    publisher: 'Canonical'
-    offer: 'UbuntuServer'
-    sku: '16_04-lts-gen2'
-    version: 'latest'
-  }
-  'Ubuntu_18.04_Gen2': {
-    publisher: 'Canonical'
-    offer: 'UbuntuServer'
-    sku: '18_04-lts-gen2'
-    version: 'latest'
-  }
   'Ubuntu_20.04_Gen2': {
     publisher: 'Canonical'
     offer: '0001-com-ubuntu-server-focal'
@@ -657,12 +446,6 @@ var linuxComputeNodeImages = {
     publisher: 'Canonical'
     offer: 'ubuntu-24_04-lts'
     sku: 'server'
-    version: 'latest'
-  }
-  'Ubuntu_18.04_HPC_Gen2': {
-    publisher: 'Microsoft-DSVM'
-    offer: 'Ubuntu-HPC'
-    sku: '1804'
     version: 'latest'
   }
   'Ubuntu_20.04_HPC_Gen2': {
